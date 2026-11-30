@@ -1441,6 +1441,79 @@
       "factIds": [],
       "serviceIds": [],
       "sourceQuery": "未経験 転職 it"
+    },
+    {
+      "slug": "reskilling-koskin-individual-requirements",
+      "type": "guide",
+      "title": "リスキリング補助金を個人が申請するときの対象講座と条件",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "個人事業主やフリーランスが申請する際に必要な要件と対象講座の確認方法を、実際の手続きの順番に沿って解説します。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 個人"
+    },
+    {
+      "slug": "reskilling-koskin-application-steps",
+      "type": "guide",
+      "title": "リスキリング補助金申請方法を初心者が最初に確認する手順",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "補助金の対象者判定から支給までの流れを、必要な書類と判定基準の順序立てて説明します。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金申請方法"
+    },
+    {
+      "slug": "kyufu-shikyu-shinsei-preparation",
+      "type": "guide",
+      "title": "教育訓練給付金支給申請書に必要な書類と申し込み順序",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "支給申請を出す前に用意すべき書類と、ハローワークに提出するときの手続きの流れを明確にします。",
+      "factIds": [
+        "kyufu-jizen-tetsuzuki",
+        "kyufu-shikyu-youken"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金支給申請書"
+    },
+    {
+      "slug": "douga-henshu-school-kyufu-3company",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の対象になった動画編集スクール3社を、給付率と卒業後の案件紹介の実績で比較します。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "video-editor-course",
+        "creators-japan"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "shakai-jin-english-chinese-comparison",
+      "type": "compare",
+      "title": "社会人の英会話とビジネス中国語、通学とオンラインの料金と講師で比較する",
+      "categorySlug": "language",
+      "category": "語学・留学",
+      "theme": "英会話スクールと中国語教室それぞれで、通学とオンラインのコース形態による料金と講師の質の違いを実績で比べます。",
+      "factIds": [],
+      "serviceIds": [
+        "gaba",
+        "nova",
+        "toraiz",
+        "shoba-chinese"
+      ],
+      "sourceQuery": "中国語 教室 オンライン"
     }
   ]
 }
