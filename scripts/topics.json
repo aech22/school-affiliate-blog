@@ -1514,6 +1514,63 @@
         "shoba-chinese"
       ],
       "sourceQuery": "中国語 教室 オンライン"
+    },
+    {
+      "slug": "reskilling-subsidy-individual-eligibility-and-application",
+      "type": "guide",
+      "title": "リスキリング補助金を個人が申請するときの対象講座と条件",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "個人事業主やフリーランスが実際に申請できるリスキリング補助金の対象者要件と講座選びの実務を整理します。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 個人"
+    },
+    {
+      "slug": "video-editing-school-subsidy-grant-comparison",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の対象になっている動画編集スクール3社を、給付率と卒業後の案件紹介の実績で比較します。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "video-editor-course",
+        "creators-japan"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "notebook-pc-external-monitor-desk-setup-night-study",
+      "type": "essay",
+      "title": "夜間の勉強を効率化する、ノートパソコン＋外部モニターのデスク配置",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "ノートパソコン1枚では限界がある夜の学習環境で、外部モニターをどこに置くかで集中力と学習時間が変わる理由を解説します。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "laptop-stand",
+        "mobile-monitor",
+        "desk-light-led"
+      ],
+      "sourceQuery": "ノートパソコン スタンド おすすめ"
+    },
+    {
+      "slug": "social-se-transition-30s-40s-job-market-gap",
+      "type": "problem",
+      "title": "社内SE転職は30代と40代で求人数がなぜ減るのか、実装経験が分岐点になる理由",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "社内SE転職で年代が上がるにつれ求人が減る現象は、スキル不足ではなく実装経験の有無が採用判断の分岐点になるからです。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "社内se 転職 40代"
     }
   ]
 }
