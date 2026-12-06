@@ -157,12 +157,6 @@
       "blockedReason": "2026-11-30 週次需要チェックで停止。11-16 business-chinese-school-comparison・11-23 business-chinese-course-comparison に続く3回目の入れ直し。serviceIds の toraiz は英語コーチングで中国語の比較として成り立たず、題名の「料金」の根拠も台帳に無い。11-28 に同主題の english-conversation-school-business-chinese-comparison が公開済みで、出れば同主題の4本目になる。"
     },
     {
-      "slug": "shakai-jin-english-chinese-comparison",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "reskilling-subsidy-individual-eligibility-and-application",
       "failures": 0,
       "blocked": false,
