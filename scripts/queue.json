@@ -159,14 +159,16 @@
     {
       "slug": "reskilling-subsidy-individual-eligibility-and-application",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-07 週次需要チェックで停止。題名が 12-02 公開の reskilling-koskin-individual-requirements と一字一句同じ。リスキリング補助金の記事は既に13本あり、新規公募は令和7年9月16日で終了している。"
     },
     {
       "slug": "video-editing-school-subsidy-grant-comparison",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-07 週次需要チェックで停止。題名が 12-05 公開の douga-henshu-school-kyufu-3company と一字一句同じ。『補助金対応』『給付金の対象』の表記と『案件紹介の実績』は台帳に根拠が無い（09-28 から継続の指摘と同型）。"
     },
     {
       "slug": "notebook-pc-external-monitor-desk-setup-night-study",
@@ -177,8 +179,9 @@
     {
       "slug": "social-se-transition-30s-40s-job-market-gap",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-07 週次需要チェックで停止。題名が 11-27 公開の social-se-transition-30s-40s-job-market と一字一句同じ。"
     }
   ]
 }
