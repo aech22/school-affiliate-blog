@@ -1571,6 +1571,79 @@
       "factIds": [],
       "serviceIds": [],
       "sourceQuery": "社内se 転職 40代"
+    },
+    {
+      "slug": "reskilling-koseigyoshu-taisho",
+      "type": "guide",
+      "title": "リスキリング補助金は個人事業主・フリーランスが対象なのか｜条件と手続きの流れ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "個人事業主やフリーランスがリスキリング補助金を申請できるかどうか、対象要件と手続きを明確にする。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 個人"
+    },
+    {
+      "slug": "kyufu-kaisigai-zaishu-shikyu",
+      "type": "guide",
+      "title": "教育訓練給付金は海外在住でも申請できるのか、条件と手続きの流れ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "海外に住みながら教育訓練給付金を受けられるか、ハローワークへの要件を解説する。",
+      "factIds": [
+        "kyufu-ippan",
+        "kyufu-jizen-tetsuzuki"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金 海外在住"
+    },
+    {
+      "slug": "douga-henshu-kyufu-taisho-3sha",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の対象になっている動画編集スクールの中から、補助金の給付率と卒業後の案件紹介実績で3社を比較する。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "video-editor-course",
+        "creators-japan"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "syakaijin-chuugokugo-kyousitu-zenseki-ryoukin",
+      "type": "compare",
+      "title": "ビジネス中国語の教室・オンライン講座を比較｜通学と遠隔の料金と講師で選ぶ",
+      "categorySlug": "language",
+      "category": "語学・留学",
+      "theme": "社会人が仕事の実務で使う中国語を学ぶとき、通学教室とオンライン講座の講師の質と料金体系の違いを比較する。",
+      "factIds": [],
+      "serviceIds": [
+        "shoba-chinese",
+        "gaba",
+        "nova"
+      ],
+      "sourceQuery": "中国語 教室 オンライン"
+    },
+    {
+      "slug": "kyufu-shikyu-shinsei-junbi-shoruui",
+      "type": "guide",
+      "title": "教育訓練給付金支給申請書に必要な書類と申し込み順序",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "講座修了後、教育訓練給付金の支給申請を始める前に、ハローワークに提出する書類と手続きの順序を事前に押さえる。",
+      "factIds": [
+        "kyufu-jizen-tetsuzuki",
+        "kyufu-shikyu-youken"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金支給申請書 記入例"
     }
   ]
 }
