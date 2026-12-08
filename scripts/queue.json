@@ -178,12 +178,6 @@
       "blockedReason": "2026-12-07 週次需要チェックで停止。題名が 11-27 公開の social-se-transition-30s-40s-job-market と一字一句同じ。"
     },
     {
-      "slug": "reskilling-koseigyoshu-taisho",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "kyufu-kaisigai-zaishu-shikyu",
       "failures": 0,
       "blocked": false,
