@@ -178,12 +178,6 @@
       "blockedReason": "2026-12-07 週次需要チェックで停止。題名が 11-27 公開の social-se-transition-30s-40s-job-market と一字一句同じ。"
     },
     {
-      "slug": "douga-henshu-kyufu-taisho-3sha",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "syakaijin-chuugokugo-kyousitu-zenseki-ryoukin",
       "failures": 0,
       "blocked": false,
@@ -191,6 +185,24 @@
     },
     {
       "slug": "kyufu-shikyu-shinsei-junbi-shoruui",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "reskilling-kosho-rirekisho-junbi",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "kaigyo-chokugo-risuking-taishoku-chu",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
       "failures": 0,
       "blocked": false,
       "lastViolations": []

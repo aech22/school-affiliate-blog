@@ -1644,6 +1644,45 @@
       ],
       "serviceIds": [],
       "sourceQuery": "教育訓練給付金支給申請書 記入例"
+    },
+    {
+      "slug": "reskilling-kosho-rirekisho-junbi",
+      "type": "guide",
+      "title": "リスキリング補助金の申請書類は、ハローワークに行く前に何を用意するか",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "リスキリング補助金の申請手続きで、事前準備が必要な書類を明確にします。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金申請方法"
+    },
+    {
+      "slug": "kaigyo-chokugo-risuking-taishoku-chu",
+      "type": "problem",
+      "title": "リスキリング補助金は離職中でも申請できるのか、条件と手続きの流れ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "離職期間中のリスキリング補助金の申請可否と、実際の手続きステップを整理します。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 対象者"
+    },
+    {
+      "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
+      "type": "compare",
+      "title": "社内SE転職で30代の求人が減る理由と、実務経験を評価する転職エージェント3社の基準",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "30代の社内SE転職が難しい理由を、エージェント3社の求人基準から読み解きます。",
+      "factIds": [],
+      "serviceIds": [
+        "se-navi",
+        "it-consultant-bank",
+        "strategy-consultant-bank"
+      ],
+      "sourceQuery": "社内se 転職 未経験"
     }
   ]
 }
