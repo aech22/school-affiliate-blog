@@ -179,9 +179,11 @@
     },
     {
       "slug": "syakaijin-chuugokugo-kyousitu-zenseki-ryoukin",
-      "failures": 0,
+      "failures": 1,
       "blocked": false,
-      "lastViolations": []
+      "lastViolations": [
+        "1万円"
+      ]
     },
     {
       "slug": "kyufu-shikyu-shinsei-junbi-shoruui",
