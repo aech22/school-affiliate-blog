@@ -180,20 +180,23 @@
     {
       "slug": "kyufu-shikyu-shinsei-junbi-shoruui",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-14 週次需要チェックで停止。題名が 12-04 公開の kyufu-shikyu-shinsei-preparation と一字一句同じ。11-02 に止めた kyuyo-shinsei-hitsuyou-shorui-junbi とも同主題。"
     },
     {
       "slug": "reskilling-kosho-rirekisho-junbi",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-14 週次需要チェックで停止。題名が申請窓口をハローワークとしているが、リスキリング補助金は経済産業省の事業でハローワークは窓口ではない。題材自体も新規公募終了（reskilling-koubo-shuryo）で成り立たない。"
     },
     {
       "slug": "kaigyo-chokugo-risuking-taishoku-chu",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-14 週次需要チェックで停止。題名が公開済みの reskilling-kigyou-taishoku-teate とほぼ同じ（文字2-gramの重なり0.90）。factIds が空で、対象者の可否を根拠なしに書くことになる。"
     },
     {
       "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
