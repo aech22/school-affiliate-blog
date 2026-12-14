@@ -200,9 +200,11 @@
     },
     {
       "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
-      "failures": 0,
+      "failures": 1,
       "blocked": false,
-      "lastViolations": []
+      "lastViolations": [
+        "96.5%"
+      ]
     },
     {
       "slug": "syakaijin-chuugokugo-kyousitu-zenseki-ryoukin",
