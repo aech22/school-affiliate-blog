@@ -1683,6 +1683,79 @@
         "strategy-consultant-bank"
       ],
       "sourceQuery": "社内se 転職 未経験"
+    },
+    {
+      "slug": "reskilling-subsidy-application-timeline",
+      "type": "guide",
+      "title": "リスキリング補助金申請方法｜離職中でも対象になる条件と支給までの流れ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "離職状態でも対象となるリスキリング補助金の要件と、申請から支給までの実際のステップを明確にする。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 いつまで"
+    },
+    {
+      "slug": "single-laptop-external-monitor-desk-layout",
+      "type": "essay",
+      "title": "ノートパソコン1枚で学ぶとき、外部モニターの配置が学習時間を変える理由",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "夜間に限られた時間で学ぶ人が、ノートパソコンと外部モニターの配置をどう工夫すると学習効率が上がるのかを、物理的な視線の移動から説明する。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "laptop-stand",
+        "mobile-monitor"
+      ],
+      "sourceQuery": "ノートパソコン スタンド おすすめ"
+    },
+    {
+      "slug": "business-chinese-classroom-online-comparison",
+      "type": "compare",
+      "title": "ビジネス中国語の教室・オンライン講座を比較｜通学と遠隔の料金と講師で選ぶ",
+      "categorySlug": "language",
+      "category": "語学・留学",
+      "theme": "社会人がビジネス中国語を学ぶとき、通学教室とオンライン講座の料金差と講師の質をどう比べるか。",
+      "factIds": [],
+      "serviceIds": [
+        "shoba-chinese",
+        "toraiz",
+        "nova"
+      ],
+      "sourceQuery": "中国語 教室 オンライン"
+    },
+    {
+      "slug": "general-education-training-benefit-overseas-residence",
+      "type": "guide",
+      "title": "教育訓練給付金は海外在住でも申請できるのか｜条件と手続きの流れ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "海外に住んでいる場合の教育訓練給付金の申請可否と、実際の手続きプロセスを明確にする。",
+      "factIds": [
+        "kyufu-ippan",
+        "kyufu-jizen-tetsuzuki"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金 ハローワーク 運転免許"
+    },
+    {
+      "slug": "online-interview-camera-lighting-desk-positioning",
+      "type": "essay",
+      "title": "Web面接のカメラ位置と照明は、デスク配置から決まる理由",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "オンライン面接で見落とされるカメラ位置と照明の問題が、実は机の配置という基本から始まることを実装レベルで説明する。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "ring-light",
+        "desk-light-led",
+        "webcam-1080p"
+      ],
+      "sourceQuery": "web面接 照明 おすすめ"
     }
   ]
 }

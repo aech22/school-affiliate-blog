@@ -200,7 +200,7 @@
     },
     {
       "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
-      "failures": 1,
+      "failures": 2,
       "blocked": false,
       "lastViolations": [
         "96.5%"
@@ -213,6 +213,36 @@
       "lastViolations": [
         "1万円"
       ]
+    },
+    {
+      "slug": "reskilling-subsidy-application-timeline",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "single-laptop-external-monitor-desk-layout",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "business-chinese-classroom-online-comparison",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "general-education-training-benefit-overseas-residence",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "online-interview-camera-lighting-desk-positioning",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
     }
   ]
 }
