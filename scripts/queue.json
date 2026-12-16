@@ -199,14 +199,6 @@
       "blockedReason": "2026-12-14 週次需要チェックで停止。題名が公開済みの reskilling-kigyou-taishoku-teate とほぼ同じ（文字2-gramの重なり0.90）。factIds が空で、対象者の可否を根拠なしに書くことになる。"
     },
     {
-      "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
-      "failures": 2,
-      "blocked": false,
-      "lastViolations": [
-        "96.5%"
-      ]
-    },
-    {
       "slug": "syakaijin-chuugokugo-kyousitu-zenseki-ryoukin",
       "failures": 3,
       "blocked": true,
@@ -243,6 +235,14 @@
       "failures": 0,
       "blocked": false,
       "lastViolations": []
+    },
+    {
+      "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
+      "failures": 3,
+      "blocked": true,
+      "lastViolations": [
+        "96.5%"
+      ]
     }
   ]
 }
