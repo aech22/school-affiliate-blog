@@ -207,12 +207,6 @@
       ]
     },
     {
-      "slug": "business-chinese-classroom-online-comparison",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "general-education-training-benefit-overseas-residence",
       "failures": 0,
       "blocked": false,
@@ -231,6 +225,24 @@
       "lastViolations": [
         "96.5%"
       ]
+    },
+    {
+      "slug": "social-se-transition-30s-job-decline",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "video-editing-school-subsidy-matching-2025",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "learning-plan-breakdown-environment-not-willpower",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
     }
   ]
 }

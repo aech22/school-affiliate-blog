@@ -1756,6 +1756,49 @@
         "webcam-1080p"
       ],
       "sourceQuery": "web面接 照明 おすすめ"
+    },
+    {
+      "slug": "social-se-transition-30s-job-decline",
+      "type": "problem",
+      "title": "社内SE転職で30代の求人が減る理由と、実務経験を評価する転職エージェント3社の基準",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "30代で社内SE求人が激減する背景にある実装経験の評価基準を、エージェントの求人票から読み解きます。",
+      "factIds": [],
+      "serviceIds": [
+        "se-navi",
+        "r4career",
+        "strategy-consultant-bank"
+      ],
+      "sourceQuery": "社内se 転職 未経験"
+    },
+    {
+      "slug": "video-editing-school-subsidy-matching-2025",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の対象講座として認定されている動画編集スクールを、給付率と卒業後の案件紹介実績で比較します。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "creators-japan",
+        "daytra"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "learning-plan-breakdown-environment-not-willpower",
+      "type": "essay",
+      "title": "学習計画が崩れるのは、意志の問題ではなく環境要因である",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "毎日続けられない人の多くは、机の置き方や照明、タイマーの選択を見直していません。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "勉強 習慣化 できない"
     }
   ]
 }
