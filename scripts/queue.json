@@ -209,8 +209,9 @@
     {
       "slug": "online-interview-camera-lighting-desk-positioning",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-21 週次需要チェックで停止。題名が 11-30 に止めた web-interview-lighting-desk-camera-positioning と一字一句同じ。11-22 公開の web-interview-camera-lighting-setup ともほぼ同主題で、Web面接の照明とデスク配置の記事は既に複数ある。"
     },
     {
       "slug": "syakai-se-tennsyoku-30dai-kibou-ge",
@@ -223,14 +224,16 @@
     {
       "slug": "social-se-transition-30s-job-decline",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-21 週次需要チェックで停止。題名が 12-16 にゲート落ち3回で止まった syakai-se-tennsyoku-30dai-kibou-ge と一字一句同じ。落ちた数値 96.5% は se-navi のレジストリ由来で、この項目も se-navi を参照する。theme の『求人票から読み解く』も根拠になるデータが無い。"
     },
     {
       "slug": "video-editing-school-subsidy-matching-2025",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-21 週次需要チェックで停止。題名が 12-05 公開の douga-henshu-school-kyufu-3company、12-10 公開の douga-henshu-kyufu-taisho-3sha と一字一句同じ。theme が3社を『教育訓練給付金の対象講座として認定されている』と断定しているが、services.json にも facts.json にも根拠が無い。"
     },
     {
       "slug": "learning-plan-breakdown-environment-not-willpower",
