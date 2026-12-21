@@ -1799,6 +1799,81 @@
       "factIds": [],
       "serviceIds": [],
       "sourceQuery": "勉強 習慣化 できない"
+    },
+    {
+      "slug": "reskilling-kosho-individual-requirement",
+      "type": "guide",
+      "title": "リスキリング補助金を個人が申請するときの対象講座と条件",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "個人事業主やフリーランスが申請対象になるか、公式の対象者要件と講座選びの分岐点を解説します。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 個人"
+    },
+    {
+      "slug": "kyoiku-kunren-shikyu-shinsei-shoruiken",
+      "type": "guide",
+      "title": "教育訓練給付金支給申請書に必要な書類と申し込み順序",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "支給申請書を出す前にハローワークで何を用意するべきか、手続きの流れと必要書類をリストアップします。",
+      "factIds": [
+        "kyufu-jizen-tetsuzuki",
+        "kyufu-shikyu-youken"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金支給申請書"
+    },
+    {
+      "slug": "shakai-se-tenshoku-30s-query-gap",
+      "type": "problem",
+      "title": "社内SE転職で30代の求人が減る理由と、実務経験を評価する転職エージェント3社の基準",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "30代の求人が20代より少ない分岐点は実装経験にあります。年代ごとの評価基準が異なるエージェント3社を比較します。",
+      "factIds": [],
+      "serviceIds": [
+        "se-navi",
+        "it-consultant-bank",
+        "strategy-consultant-bank"
+      ],
+      "sourceQuery": "社内se 転職 40代"
+    },
+    {
+      "slug": "douga-henshu-school-kyoiku-kunren-top3",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の対象になった動画編集スクール3社を、給付率と卒業後の案件紹介実績で比較します。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "video-editor-course",
+        "daytra"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "online-mensetsu-camera-syomei-haichi",
+      "type": "essay",
+      "title": "Web面接のカメラ位置と照明は、デスク配置から決まる理由",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "オンライン面接で見落とされている課題は、カメラの高さと室内照明の関係です。限られたスペースで何を優先するかを考えます。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "ring-light",
+        "webcam-1080p",
+        "laptop-stand"
+      ],
+      "sourceQuery": "web面接 照明"
     }
   ]
 }
