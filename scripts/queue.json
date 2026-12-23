@@ -236,12 +236,6 @@
       "blockedReason": "2026-12-21 週次需要チェックで停止。題名が 12-05 公開の douga-henshu-school-kyufu-3company、12-10 公開の douga-henshu-kyufu-taisho-3sha と一字一句同じ。theme が3社を『教育訓練給付金の対象講座として認定されている』と断定しているが、services.json にも facts.json にも根拠が無い。"
     },
     {
-      "slug": "kyoiku-kunren-shikyu-shinsei-shoruiken",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "shakai-se-tenshoku-30s-query-gap",
       "failures": 0,
       "blocked": false,
