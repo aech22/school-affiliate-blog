@@ -1874,6 +1874,47 @@
         "laptop-stand"
       ],
       "sourceQuery": "web面接 照明"
+    },
+    {
+      "slug": "reskilling-kosho-individual-application-steps",
+      "type": "guide",
+      "title": "リスキリング補助金を個人が申請するときの対象講座と条件",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "個人が補助金を申請する際に、対象講座の確認と申請条件を整理する実務ガイド。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金 個人"
+    },
+    {
+      "slug": "unqualified-30s-industry-change-practical-experience-gap",
+      "type": "problem",
+      "title": "30代未経験から業界を変えるとき、スクール卒業後に実務経験が評価される分岐点",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "スクール修了後、現場で通用する経験値へのギャップがどこで生まれ、どう埋まるのか。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "30代 未経験 転職 it"
+    },
+    {
+      "slug": "video-editing-school-subsidy-grant-results-comparison",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "給付金対象スクールの中から、卒業後の案件獲得実績で絞り込む選び方。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "movie-hacks",
+        "video-editor-course",
+        "creators-japan"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
     }
   ]
 }

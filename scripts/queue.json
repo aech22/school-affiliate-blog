@@ -237,9 +237,11 @@
     },
     {
       "slug": "shakai-se-tenshoku-30s-query-gap",
-      "failures": 0,
+      "failures": 1,
       "blocked": false,
-      "lastViolations": []
+      "lastViolations": [
+        "96.5%"
+      ]
     },
     {
       "slug": "douga-henshu-school-kyoiku-kunren-top3",
@@ -249,6 +251,24 @@
     },
     {
       "slug": "online-mensetsu-camera-syomei-haichi",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "reskilling-kosho-individual-application-steps",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "unqualified-30s-industry-change-practical-experience-gap",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "video-editing-school-subsidy-grant-results-comparison",
       "failures": 0,
       "blocked": false,
       "lastViolations": []
