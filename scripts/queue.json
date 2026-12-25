@@ -237,7 +237,7 @@
     },
     {
       "slug": "shakai-se-tenshoku-30s-query-gap",
-      "failures": 1,
+      "failures": 2,
       "blocked": false,
       "lastViolations": [
         "96.5%"
