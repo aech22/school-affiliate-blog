@@ -238,14 +238,16 @@
     {
       "slug": "online-mensetsu-camera-syomei-haichi",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-28 週次需要チェック: 題名が停止済み2件（web-interview-lighting-desk-camera-positioning・online-interview-camera-lighting-desk-positioning）と一字一句同じ。公開済み web-interview-camera-lighting-setup とも主題がほぼ同じ。"
     },
     {
       "slug": "reskilling-kosho-individual-application-steps",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-28 週次需要チェック: 題名が公開済み4本（12-22 公開の reskilling-kosho-individual-requirement ほか）と一字一句同じ。リスキリング事業は公募終了で、応募できない制度の記事をこれ以上増やさない。"
     },
     {
       "slug": "unqualified-30s-industry-change-practical-experience-gap",
@@ -256,8 +258,9 @@
     {
       "slug": "video-editing-school-subsidy-grant-results-comparison",
       "failures": 0,
-      "blocked": false,
-      "lastViolations": []
+      "blocked": true,
+      "lastViolations": [],
+      "blockedReason": "2026-12-28 週次需要チェック: 題名が公開済み3本（12-27 公開の douga-henshu-school-kyoiku-kunren-top3 ほか）と一字一句同じ。3社を給付金の対象と断定する前提だが services.json・facts.json に根拠が無い。"
     },
     {
       "slug": "shakai-se-tenshoku-30s-query-gap",
