@@ -250,12 +250,6 @@
       "blockedReason": "2026-12-28 週次需要チェック: 題名が公開済み4本（12-22 公開の reskilling-kosho-individual-requirement ほか）と一字一句同じ。リスキリング事業は公募終了で、応募できない制度の記事をこれ以上増やさない。"
     },
     {
-      "slug": "unqualified-30s-industry-change-practical-experience-gap",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "video-editing-school-subsidy-grant-results-comparison",
       "failures": 0,
       "blocked": true,
@@ -269,6 +263,42 @@
       "lastViolations": [
         "96.5%"
       ]
+    },
+    {
+      "slug": "kyufu-support-shikyu-application-checklist",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "video-editing-school-subsidy-3way-compare",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "social-insider-career-shift-30s",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "notebook-monitor-layout-night-study",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "web-interview-lighting-camera-position",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "learning-plan-breakdown-environment-factor",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
     }
   ]
 }

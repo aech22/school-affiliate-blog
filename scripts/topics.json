@@ -1915,6 +1915,95 @@
         "creators-japan"
       ],
       "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "kyufu-support-shikyu-application-checklist",
+      "type": "guide",
+      "title": "教育訓練給付金支給申請書に必要な書類と申し込み順序",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金の支給申請で提出が必要な書類一覧と、ハローワークに行く前に準備すべき物をチェックリスト化します。",
+      "factIds": [
+        "kyufu-jizen-tetsuzuki",
+        "kyufu-shikyu-youken"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "教育訓練給付金支給申請書 書き方"
+    },
+    {
+      "slug": "video-editing-school-subsidy-3way-compare",
+      "type": "compare",
+      "title": "動画編集スクール補助金対応の3社比較｜教育訓練給付金と案件紹介の実績で選ぶ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "教育訓練給付金対応の動画編集スクールを、実際の給付額と卒業後の案件紹介の充実度で比較し、スクール選びで失敗しないポイントを明らかにします。",
+      "factIds": [
+        "kyufu-ippan"
+      ],
+      "serviceIds": [
+        "video-editor-course",
+        "creators-japan",
+        "movie-hacks"
+      ],
+      "sourceQuery": "動画編集 スクール 補助金"
+    },
+    {
+      "slug": "social-insider-career-shift-30s",
+      "type": "problem",
+      "title": "30代で未経験業界に転職するとき、スクール卒業後に実務経験が評価される分岐点",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "30代未経験での業界転換は、スクール卒業時点では勝負が始まっていません。採用側が実装経験をどこで判断するか、転職エージェントの見立てによる差を整理します。",
+      "factIds": [],
+      "serviceIds": [
+        "se-navi",
+        "it-consultant-bank",
+        "yumecari-agent"
+      ],
+      "sourceQuery": "30代 未経験 転職 it"
+    },
+    {
+      "slug": "notebook-monitor-layout-night-study",
+      "type": "essay",
+      "title": "夜間の勉強を効率化する、ノートパソコン＋外部モニターのデスク配置",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "ノートパソコン1台で学ぶ社会人が、限られた夜間の勉強時間を最大活用するには、画面と照明の配置が変わります。物理的な制約から整理します。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "laptop-stand",
+        "mobile-monitor",
+        "desk-light-led"
+      ],
+      "sourceQuery": "ノートパソコン スタンド おすすめ"
+    },
+    {
+      "slug": "web-interview-lighting-camera-position",
+      "type": "essay",
+      "title": "Web面接のカメラ位置と照明は、デスク配置から決まる理由",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "オンライン面接で見落とされるのは、照明や表情ではなく、実は机の上の配置です。逆算してセットアップすると、カメラとライトの位置が自動的に決まります。",
+      "factIds": [],
+      "serviceIds": [],
+      "productIds": [
+        "webcam-1080p",
+        "ring-light",
+        "desk-light-led"
+      ],
+      "sourceQuery": "web面接 照明 おすすめ"
+    },
+    {
+      "slug": "learning-plan-breakdown-environment-factor",
+      "type": "essay",
+      "title": "学習計画が崩れるのは、意志の問題ではなく環境要因である",
+      "categorySlug": "workspace",
+      "category": "働く環境",
+      "theme": "社会人の学習計画がなぜ続かないのか。意志力の話ではなく、机・時間帯・通知設定といった環境要因の見落としから起きる、実装レベルの分岐点を整理します。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "勉強 習慣化 できない"
     }
   ]
 }
