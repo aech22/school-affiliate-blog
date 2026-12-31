@@ -266,9 +266,11 @@
     },
     {
       "slug": "social-insider-career-shift-30s",
-      "failures": 0,
+      "failures": 1,
       "blocked": false,
-      "lastViolations": []
+      "lastViolations": [
+        "96.5%"
+      ]
     },
     {
       "slug": "notebook-monitor-layout-night-study",
