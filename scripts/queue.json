@@ -265,12 +265,6 @@
       ]
     },
     {
-      "slug": "notebook-monitor-layout-night-study",
-      "failures": 0,
-      "blocked": false,
-      "lastViolations": []
-    },
-    {
       "slug": "web-interview-lighting-camera-position",
       "failures": 0,
       "blocked": false,
@@ -278,6 +272,24 @@
     },
     {
       "slug": "learning-plan-breakdown-environment-factor",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "reskilling-subsidy-application-documents-checklist",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "chinese-business-language-classroom-vs-online-comparison",
+      "failures": 0,
+      "blocked": false,
+      "lastViolations": []
+    },
+    {
+      "slug": "career-change-30s-practical-experience-inflection-point",
       "failures": 0,
       "blocked": false,
       "lastViolations": []

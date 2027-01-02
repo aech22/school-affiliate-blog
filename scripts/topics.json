@@ -2004,6 +2004,45 @@
       "factIds": [],
       "serviceIds": [],
       "sourceQuery": "勉強 習慣化 できない"
+    },
+    {
+      "slug": "reskilling-subsidy-application-documents-checklist",
+      "type": "guide",
+      "title": "リスキリング補助金申請に必要な書類一覧｜ハローワーク提出前の準備ステップ",
+      "categorySlug": "qualification",
+      "category": "学び・スキル講座",
+      "theme": "リスキリング補助金の申請書類が複数あり、提出順序を間違えると二度手間になる。提出前に必要な書類を整理し、ハローワークでの手続きを最小化する。",
+      "factIds": [
+        "reskilling-koubo-shuryo"
+      ],
+      "serviceIds": [],
+      "sourceQuery": "リスキリング 補助金申請方法"
+    },
+    {
+      "slug": "chinese-business-language-classroom-vs-online-comparison",
+      "type": "compare",
+      "title": "ビジネス中国語スクール｜通学とオンライン講座の料金と講師で比較",
+      "categorySlug": "language",
+      "category": "語学・留学",
+      "theme": "社会人がビジネス中国語を学ぶとき、通学型とオンライン型で講師の資格・料金が大きく異なる。実務で使える表現を学べるスクールの選び方。",
+      "factIds": [],
+      "serviceIds": [
+        "shoba-chinese",
+        "toraiz",
+        "nova"
+      ],
+      "sourceQuery": "中国語 教室 オンライン"
+    },
+    {
+      "slug": "career-change-30s-practical-experience-inflection-point",
+      "type": "problem",
+      "title": "30代で業界を変えるとき、スクール卒業後に実務経験が評価される分岐点",
+      "categorySlug": "career",
+      "category": "転職・働き方",
+      "theme": "30代の業界未経験者がスクール卒業後に転職するとき、最初の実務案件をどう獲得するかが、その後のキャリアを左右する。案件紹介の有無で求人の質が変わる理由。",
+      "factIds": [],
+      "serviceIds": [],
+      "sourceQuery": "30代 未経験 転職 it"
     }
   ]
 }
